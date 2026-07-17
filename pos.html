@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>POS System</title>
+
+        <!-- bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <!-- custom stylesheet -->
+        <link rel="stylesheet" href="css/pos.css">
+    </head>
+    <body>
+        <div class="pos-shell">
+            <!-- left side pos product listing container -->
+            <section class="catalog">
+                <div class="topbar">
+                    <div class="brand">
+                        <h2>Watch Store POS</h2>
+                        <small>Select watches to add them to the order</small>
+                    </div>
+                </div>
+                <!-- Product Cards will load here -->
+                <div class="product-grid" id="productList">
+                    <!-- js will create cart items here -->
+                </div>
+            </section>
+            <!-- right side detail pos shopping cart container -->
+            <aside class="cart-panel">
+                <div class="cart-header">
+                    <h3>Current Order</h3>
+                    <span class="badge-count" id="cartCount">0 items</span>
+                </div>
+                <!-- cart items session -->
+                <div id="cartList" class="cart-items">
+                    <!-- js will create cart items here -->
+                </div>
+                <!-- checkout session -->
+                <div class="checkout">
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <strong id="subtotalPrice">$0.00</strong>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="totalPrice">$0.00</span>
+                    </div>
+                    <div class="khr-total">
+                        <span>Total (KHR)</span>
+                        <span id="totalKHR">0 ៛</span>
+                    </div>
+                    <div class="received-label">AMOUNT RECEIVED (USD)</div>
+                    <input type="number" class="received-input" id="customerPay" placeholder="0.00">
+                    <div class="change-box">
+                        <span>Change</span>
+                        <div class="text-end">
+                            <strong id="changeMoney">$0.00</strong><br>
+                            <small id="changeKHR">0 ៛</small>
+                        </div>
+                    </div>
+                    <div class="action-row">
+                        <button id="btnCancel" class="btn-action btn-cancel">Cancel</button>
+                        <button id="btnPay" class="btn-action btn-pay">Pay Now</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <!-- bootstrap -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- custom script -->
+        <script src="database/products.js"></script> <!-- we need to load products data before any js :) -->
+        <script src="js/pos.js"></script>
+    </body>
+</html>

@@ -1,0 +1,75 @@
+    /* Product Management Custom Stylesheet */
+
+/* general style */
+* { box-sizing: border-box; }
+body {
+    background: #f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* page title */
+h1 { font-weight: bold; }
+
+/* card */
+.card {
+    border: none;
+    border-radius: 12px;
+}
+.card-header {
+    background: white;
+    border-bottom: 1px solid #eeeeee;
+}
+
+/* create product form */
+.form-control { border-radius: 8px; }
+.form-control:focus {
+    box-shadow: none;
+    border-color: #333333;
+}
+.form-label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* products listing table */
+table img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    background: #f8f8f8;
+    border-radius: 8px;
+    padding: 5px;
+}
+.table th {
+    font-size: 14px;
+    background: #f8f9fa;
+}
+.table td { vertical-align: middle; }
+.product-name { font-weight: bold; }
+.product-category {
+    color: gray;
+    font-size: 14px;
+}
+
+/* custom button */
+.btn { border-radius: 8px; }
+.btn-edit { margin-right: 5px; }
+
+#productCount {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+/* mobile scene */
+@media( max-width:992px ) {
+    .card { margin-bottom: 20px; }
+}
+@media( max-width:768px ) {
+    h1 { font-size: 28px; }
+    table { font-size: 14px; }
+    table img {
+        width: 45px;
+        height: 45px;
+    }
+}
